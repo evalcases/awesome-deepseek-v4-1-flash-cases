@@ -15,6 +15,8 @@ The author used DeepSeek V4.1 Flash at high reasoning to build an Apex Formula 1
 
 **Settings:** reasoning effort high
 
+[![Apex Formula 1 Configurator](https://files.evalcases.com/cases/deepseek-v4-1-flash-apex-f1-configurator/x-image-98b5ae11d6c5.jpg)](https://www.evalcases.com/cases/deepseek-v4-1-flash-apex-f1-configurator)
+
 [Output link](https://formula1model.vercel.app)
 
 **Run metrics:** total 249.0s
