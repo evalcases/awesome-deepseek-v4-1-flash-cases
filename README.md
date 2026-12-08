@@ -8,24 +8,30 @@ The best real-world DeepSeek V4.1 Flash outputs people posted, picked by [EvalCa
 
 ## Works (1)
 
-| Preview | Work | Category | Author | Likes | Bookmarks |
-|---|---|---|---|---|---|
-| <a href="https://www.evalcases.com/cases/deepseek-v4-1-flash-apex-f1-configurator"><img src="https://files.evalcases.com/cases/deepseek-v4-1-flash-apex-f1-configurator/x-image-98b5ae11d6c5.jpg" width="240" alt="Apex Formula 1 Configurator"></a> | [Apex Formula 1 Configurator](cases/deepseek-v4-1-flash-apex-f1-configurator.md) | 3D objects | @0xtobiet_ | 173 | — |
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/deepseek-v4-1-flash-apex-f1-configurator"><img src="assets/thumbs/deepseek-v4-1-flash-apex-f1-configurator.jpg" width="200" alt="Apex Formula 1 Configurator"></a><br><a href="cases/deepseek-v4-1-flash-apex-f1-configurator.md">Apex Formula 1 Configurator</a> · ❤️ 173</td>
+</tr>
+</table>
 
 ## Comparisons (8)
 
 DeepSeek V4.1 Flash side by side with other models. Each comparison also appears in the other models' repos.
 
-| Preview | Work | Category | Author | Likes | Bookmarks |
-|---|---|---|---|---|---|
-| <a href="https://www.evalcases.com/cases/combine-harvester-vs-deepseek"><img src="https://files.evalcases.com/cases/combine-harvester-vs-deepseek/video-1-poster-b106983cec1c.jpg" width="240" alt="Combine Harvester: HungerG vs DeepSeek"></a> | [Combine Harvester: HungerG vs DeepSeek](comparisons/combine-harvester-vs-deepseek.md) | 3D objects | @LatentOperatorX | 240 | — |
-| <a href="https://www.evalcases.com/cases/crypto-trading-dashboard-comparison"><img src="https://files.evalcases.com/cases/crypto-trading-dashboard-comparison/x-image-c28555b2fe22.jpg" width="240" alt="Crypto Trading Intelligence Dashboard"></a> | [Crypto Trading Intelligence Dashboard](comparisons/crypto-trading-dashboard-comparison.md) | Interfaces & web | @CryptoTitans1 | 170 | — |
-| <a href="https://www.evalcases.com/cases/gaussian-splat-snow-village"><img src="https://files.evalcases.com/cases/gaussian-splat-snow-village/video-1-poster-577ca9af340c.jpg" width="240" alt="Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek & Astra"></a> | [Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek & Astra](comparisons/gaussian-splat-snow-village.md) | 3D worlds | @loktar00 | 163 | — |
-| <a href="https://www.evalcases.com/cases/a380-takeoff-threejs"><img src="https://files.evalcases.com/cases/a380-takeoff-threejs/cover-69a7e2c08da0.jpg" width="240" alt="Airbus A380 Takeoff in Three.js"></a> | [Airbus A380 Takeoff in Three.js](comparisons/a380-takeoff-threejs.md) | 3D objects | @LatentOperatorX | 121 | — |
-| <a href="https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models"><img src="https://files.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models/x-image-7938e7ffce86.jpg" width="240" alt="MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess"></a> | [MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess](comparisons/alicankiraz0-port-crane-chess-four-models.md) | Simulations & effects | @AlicanKiraz0 | 107 | — |
-| <a href="https://www.evalcases.com/cases/blender-ramen-stall-diorama"><img src="https://files.evalcases.com/cases/blender-ramen-stall-diorama/video-1-poster-93f61686af1e.jpg" width="240" alt="Blender Ramen Stall Diorama"></a> | [Blender Ramen Stall Diorama](comparisons/blender-ramen-stall-diorama.md) | 3D worlds | @superalesha | 105 | — |
-| <a href="https://www.evalcases.com/cases/drifting-isle-comparison"><img src="https://files.evalcases.com/cases/drifting-isle-comparison/video-1-poster-e63f1a6167fc.jpg" width="240" alt="Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash"></a> | [Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash](comparisons/drifting-isle-comparison.md) | 3D worlds | @ItsmeAjayKV | 102 | — |
-| <a href="https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot"><img src="https://files.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot/x-image-c9046d2f181b.jpg" width="240" alt="Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans"></a> | [Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans](comparisons/analyzestripes-pelican-four-model-oneshot.md) | 2D graphics | @analyzestripes | 0 | — |
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/combine-harvester-vs-deepseek"><img src="assets/thumbs/combine-harvester-vs-deepseek.jpg" width="200" alt="Combine Harvester: HungerG vs DeepSeek"></a><br><a href="comparisons/combine-harvester-vs-deepseek.md">Combine Harvester: HungerG vs DeepSeek</a> · ❤️ 240</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/crypto-trading-dashboard-comparison"><img src="assets/thumbs/crypto-trading-dashboard-comparison.jpg" width="200" alt="Crypto Trading Intelligence Dashboard"></a><br><a href="comparisons/crypto-trading-dashboard-comparison.md">Crypto Trading Intelligence Dashboard</a> · ❤️ 170</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gaussian-splat-snow-village"><img src="assets/thumbs/gaussian-splat-snow-village.jpg" width="200" alt="Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek &amp; Astra"></a><br><a href="comparisons/gaussian-splat-snow-village.md">Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek &amp; Astra</a> · ❤️ 163</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/a380-takeoff-threejs"><img src="assets/thumbs/a380-takeoff-threejs.jpg" width="200" alt="Airbus A380 Takeoff in Three.js"></a><br><a href="comparisons/a380-takeoff-threejs.md">Airbus A380 Takeoff in Three.js</a> · ❤️ 121</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models"><img src="assets/thumbs/alicankiraz0-port-crane-chess-four-models.jpg" width="200" alt="MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess"></a><br><a href="comparisons/alicankiraz0-port-crane-chess-four-models.md">MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess</a> · ❤️ 107</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blender-ramen-stall-diorama"><img src="assets/thumbs/blender-ramen-stall-diorama.jpg" width="200" alt="Blender Ramen Stall Diorama"></a><br><a href="comparisons/blender-ramen-stall-diorama.md">Blender Ramen Stall Diorama</a> · ❤️ 105</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/drifting-isle-comparison"><img src="assets/thumbs/drifting-isle-comparison.jpg" width="200" alt="Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash"></a><br><a href="comparisons/drifting-isle-comparison.md">Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash</a> · ❤️ 102</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot"><img src="assets/thumbs/analyzestripes-pelican-four-model-oneshot.jpg" width="200" alt="Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans"></a><br><a href="comparisons/analyzestripes-pelican-four-model-oneshot.md">Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans</a> · ❤️ 0</td>
+</tr>
+</table>
 
 ## What gets in
 
