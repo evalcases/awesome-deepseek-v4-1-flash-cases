@@ -6,7 +6,7 @@ An Airbus A380 takeoff in Three.js, compared across DeepSeek V4.1 Flash, Fable 5
 
 | | |
 |---|---|
-| Models | [DeepSeek V4.1 Flash](../README.md) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [GPT-6.1 Sol](https://www.evalcases.com/models/gpt-6-1-sol) |
+| Models | [DeepSeek V4.1 Flash](../README.md) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [GPT-6.1 Sol](https://github.com/evalcases/awesome-gpt-6-1-sol-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Three.js |
 | Author | [@LatentOperatorX](https://x.com/LatentOperatorX) |
