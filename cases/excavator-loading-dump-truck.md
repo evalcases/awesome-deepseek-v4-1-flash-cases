@@ -20,9 +20,9 @@ Build a 3D excavator loading a dump truck in Three.js.
 
 ## Output
 
-[![Three.js Excavator Loading a Dump Truck](https://files.evalcases.com/cases/excavator-loading-dump-truck/cover-c29e6965c851.jpg)](https://www.evalcases.com/cases/excavator-loading-dump-truck)
+[![Three.js Excavator Loading a Dump Truck — watch on VibeBench](https://files.evalcases.com/cases/excavator-loading-dump-truck/x-image-a2133d5f8f6e.jpg)](https://www.evalcases.com/cases/excavator-loading-dump-truck)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/excavator-loading-dump-truck)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/excavator-loading-dump-truck)
 
 **Note:** Via @LatentOperatorX on X.
 
