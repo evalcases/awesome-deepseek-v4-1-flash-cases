@@ -1,12 +1,12 @@
 # Airbus A380 Takeoff in Three.js
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/a380-takeoff-threejs
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/a380-takeoff-threejs
 
 An Airbus A380 takeoff in Three.js, compared across DeepSeek V4.1 Flash, Fable 5.2 and GPT-6.1 Sol.
 
 | | |
 |---|---|
-| Models | [DeepSeek V4.1 Flash](../README.md) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [GPT-6.1 Sol](https://github.com/evalcases/awesome-gpt-6-1-sol-cases) |
+| Models | [DeepSeek V4.1 Flash](../README.md) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [GPT-6.1 Sol](https://www.evalcases.com/models/gpt-6-1-sol) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Three.js |
 | Author | [@LatentOperatorX](https://x.com/LatentOperatorX) |
@@ -39,6 +39,6 @@ Airbus A380 takeoff in Three.js.
 > Follow @LatentOperatorX for more AI battles. ⚔️
 
 ---
-[Original post](https://x.com/LatentOperatorX/status/2120205377803518132) by @LatentOperatorX · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/a380-takeoff-threejs)
+[Original post](https://x.com/LatentOperatorX/status/2120205377803518132) by @LatentOperatorX · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/a380-takeoff-threejs)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases/issues/new)._

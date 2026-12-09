@@ -1,19 +1,18 @@
-<a href="https://www.evalcases.com/models/deepseek-v4-1-flash"><img src="assets/banner.png" width="100%" alt="DeepSeek V4.1 Flash examples &amp; prompts on VibeBench"></a>
+<a href="https://www.evalcases.com/models/deepseek-v4-1-flash"><img src="assets/banner.png" width="100%" alt="DeepSeek V4.1 Flash examples &amp; prompts on EvalCases"></a>
 
 # Awesome DeepSeek V4.1 Flash cases: examples & prompts
 
-The best real-world DeepSeek V4.1 Flash outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+The best real-world DeepSeek V4.1 Flash outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** DeepSeek  
 **Released:** 2026-10-17  
-**On VibeBench:** https://www.evalcases.com/models/deepseek-v4-1-flash
+**On EvalCases:** https://www.evalcases.com/models/deepseek-v4-1-flash
 
-## Cases (2)
+## Cases (1)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/deepseek-v4-1-flash-apex-f1-configurator"><img src="assets/thumbs/deepseek-v4-1-flash-apex-f1-configurator.jpg" width="200" alt="Apex Formula 1 Configurator"></a><br><a href="cases/deepseek-v4-1-flash-apex-f1-configurator.md">Apex Formula 1 Configurator</a> · 👍 174</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/excavator-loading-dump-truck"><img src="assets/thumbs/excavator-loading-dump-truck.jpg" width="200" alt="Three.js Excavator Loading a Dump Truck"></a><br><a href="cases/excavator-loading-dump-truck.md">Three.js Excavator Loading a Dump Truck</a> · 👍 69</td>
 </tr>
 </table>
 
@@ -47,7 +46,7 @@ DeepSeek V4.1 Flash side by side with other models. Each comparison also appears
 
 ## What gets in
 
-Only good cases: ones VibeBench marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
 
 ## Credit and removal
 
