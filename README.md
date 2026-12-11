@@ -12,7 +12,7 @@ The best real-world DeepSeek V4.1 Flash outputs people posted, picked by [EvalCa
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/deepseek-v4-1-flash-apex-f1-configurator"><img src="assets/thumbs/deepseek-v4-1-flash-apex-f1-configurator.jpg" width="200" alt="Apex Formula 1 Configurator"></a><br><a href="cases/deepseek-v4-1-flash-apex-f1-configurator.md">Apex Formula 1 Configurator</a> · 👍 174</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/deepseek-v4-1-flash-apex-f1-configurator"><img src="assets/thumbs/deepseek-v4-1-flash-apex-f1-configurator.jpg" width="200" alt="Apex Formula 1 Configurator"></a><br><a href="cases/deepseek-v4-1-flash-apex-f1-configurator.md">Apex Formula 1 Configurator</a> · 👍 173</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/excavator-loading-dump-truck"><img src="assets/thumbs/excavator-loading-dump-truck.jpg" width="200" alt="Three.js Excavator Loading a Dump Truck"></a><br><a href="cases/excavator-loading-dump-truck.md">Three.js Excavator Loading a Dump Truck</a> · 👍 69</td>
 </tr>
 </table>

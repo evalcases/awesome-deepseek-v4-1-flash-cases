@@ -9,7 +9,7 @@ The author used DeepSeek V4.1 Flash at high reasoning to build an Apex Formula 1
 | Model | [DeepSeek V4.1 Flash](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@0xtobiet_](https://x.com/0xtobiet_) |
-| Original post | 9.2k views · 174 likes · 26 reposts · 26 bookmarks · 98 replies (as of 2026-12-08) |
+| Original post | 9.6k views · 173 likes · 26 reposts · 25 bookmarks · 98 replies (as of 2026-12-11) |
 
 ## Output
 
