@@ -9,7 +9,7 @@ shedntcare_ gave Step 5 and DeepSeek V4.1 Flash the same project brief. The post
 | Models | [Step 5](https://github.com/evalcases/awesome-step-5-cases) vs [DeepSeek V4.1 Flash](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@shedntcare_](https://x.com/shedntcare_) |
-| Original post | 72k views · 243 likes · 1 reposts · 188 bookmarks · 18 replies (as of 2026-12-11) |
+| Original post | 72k views · 238 likes · 1 reposts · 188 bookmarks · 18 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 
