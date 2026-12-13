@@ -5,7 +5,7 @@
 The best real-world DeepSeek V4.1 Flash outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** DeepSeek  
-**Released:** 2026-10-17  
+**Released:** 2026-10-16  
 **On EvalCases:** https://www.evalcases.com/models/deepseek-v4-1-flash
 
 ## Cases (2)
