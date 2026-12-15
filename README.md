@@ -8,17 +8,28 @@ The best real-world DeepSeek V4.1 Flash outputs people posted, picked by [EvalCa
 **Released:** 2026-10-16  
 **On EvalCases:** https://www.evalcases.com/models/deepseek-v4-1-flash
 
-## Cases (3)
+## Cases (10)
 
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/motion-driving-rally-game"><img src="assets/thumbs/motion-driving-rally-game.jpg" width="200" alt="Motion driving rally game built through the API"></a><br><a href="cases/motion-driving-rally-game.md">Motion driving rally game built through the API</a> · 👍 259</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/deepseek-v4-1-flash-apex-f1-configurator"><img src="assets/thumbs/deepseek-v4-1-flash-apex-f1-configurator.jpg" width="200" alt="Apex Formula 1 Configurator"></a><br><a href="cases/deepseek-v4-1-flash-apex-f1-configurator.md">Apex Formula 1 Configurator</a> · 👍 173</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/trailer-park-pontiac-repo-game"><img src="assets/thumbs/trailer-park-pontiac-repo-game.jpg" width="200" alt="Repo game scene with a 2003 Pontiac at a trailer home"></a><br><a href="cases/trailer-park-pontiac-repo-game.md">Repo game scene with a 2003 Pontiac at a trailer home</a> · 👍 171</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/bloodborne-fishing-hamlet-with-game-mechanics"><img src="assets/thumbs/bloodborne-fishing-hamlet-with-game-mechanics.jpg" width="200" alt="Bloodborne fishing hamlet rebuilt with game mechanics"></a><br><a href="cases/bloodborne-fishing-hamlet-with-game-mechanics.md">Bloodborne fishing hamlet rebuilt with game mechanics</a> · 👍 129</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/voxel-floating-kingdom"><img src="assets/thumbs/voxel-floating-kingdom.jpg" width="200" alt="Voxel floating kingdom of sky islands and sailing ships"></a><br><a href="cases/voxel-floating-kingdom.md">Voxel floating kingdom of sky islands and sailing ships</a> · 👍 73</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/excavator-loading-dump-truck"><img src="assets/thumbs/excavator-loading-dump-truck.jpg" width="200" alt="Three.js Excavator Loading a Dump Truck"></a><br><a href="cases/excavator-loading-dump-truck.md">Three.js Excavator Loading a Dump Truck</a> · 👍 69</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/eight-deepseek-tasks-scroll-shadow-puppet-and-3d-short"><img src="assets/thumbs/eight-deepseek-tasks-scroll-shadow-puppet-and-3d-short.jpg" width="200" alt="Eight complex tasks: Along the River scroll, shadow-puppet animation, penguins and more"></a><br><a href="cases/eight-deepseek-tasks-scroll-shadow-puppet-and-3d-short.md">Eight complex tasks: Along the River scroll, shadow-puppet animation, penguins and more</a> · 👍 26</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rainy-night-convenience-store-3d-scene"><img src="assets/thumbs/rainy-night-convenience-store-3d-scene.jpg" width="200" alt="Rainy night convenience store modeled in 3D"></a><br><a href="cases/rainy-night-convenience-store-3d-scene.md">Rainy night convenience store modeled in 3D</a> · 👍 38</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/artistic-pelican-riding-bicycle"><img src="assets/thumbs/artistic-pelican-riding-bicycle.jpg" width="200" alt="Artistic pelican riding a bicycle in a swirling starry-night style"></a><br><a href="cases/artistic-pelican-riding-bicycle.md">Artistic pelican riding a bicycle in a swirling starry-night style</a> · 👍 34</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-riding-bicycle-3d-render"><img src="assets/thumbs/pelican-riding-bicycle-3d-render.jpg" width="200" alt="3D pelican riding a bicycle along a seaside road"></a><br><a href="cases/pelican-riding-bicycle-3d-render.md">3D pelican riding a bicycle along a seaside road</a> · 👍 25</td>
 </tr>
 </table>
 
-## Comparisons (20)
+## Comparisons (22)
 
 DeepSeek V4.1 Flash side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -51,6 +62,10 @@ DeepSeek V4.1 Flash side by side with other models. Each comparison also appears
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rainy-night-chinese-courtyard-deepseek-vs-minimax"><img src="assets/thumbs/rainy-night-chinese-courtyard-deepseek-vs-minimax.jpg" width="200" alt="Rainy night Chinese courtyard in neon light, DeepSeek V4.1 Flash vs MiniMax M4"></a><br><a href="comparisons/rainy-night-chinese-courtyard-deepseek-vs-minimax.md">Rainy night Chinese courtyard in neon light, DeepSeek V4.1 Flash vs MiniMax M4</a> · 👍 58</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/freestyle-swimmer-four-model-stack"><img src="assets/thumbs/freestyle-swimmer-four-model-stack.jpg" width="200" alt="Freestyle swimmer pool sim, four-model stack"></a><br><a href="comparisons/freestyle-swimmer-four-model-stack.md">Freestyle swimmer pool sim, four-model stack</a> · 👍 51</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/road-bike-blender-modeling-deepseek-vs-astra"><img src="assets/thumbs/road-bike-blender-modeling-deepseek-vs-astra.jpg" width="200" alt="Road bike modeled in Blender, DeepSeek V4.1 Flash vs GPT-6.3 Astra"></a><br><a href="comparisons/road-bike-blender-modeling-deepseek-vs-astra.md">Road bike modeled in Blender, DeepSeek V4.1 Flash vs GPT-6.3 Astra</a> · 👍 42</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/playable-voxel-world-deepseek-vs-astra"><img src="assets/thumbs/playable-voxel-world-deepseek-vs-astra.jpg" width="200" alt="Playable voxel world built from a single prompt, DeepSeek V4.1 Flash vs GPT-6.3 Astra"></a><br><a href="comparisons/playable-voxel-world-deepseek-vs-astra.md">Playable voxel world built from a single prompt, DeepSeek V4.1 Flash vs GPT-6.3 Astra</a> · 👍 44</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lion-and-fox-soccer-animation-deepseek-vs-astra"><img src="assets/thumbs/lion-and-fox-soccer-animation-deepseek-vs-astra.jpg" width="200" alt="Lion and fox soccer animation made in C++, GPT-6.3 Astra vs DeepSeek V4.1 Flash"></a><br><a href="comparisons/lion-and-fox-soccer-animation-deepseek-vs-astra.md">Lion and fox soccer animation made in C++, GPT-6.3 Astra vs DeepSeek V4.1 Flash</a> · 👍 34</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot"><img src="assets/thumbs/analyzestripes-pelican-four-model-oneshot.jpg" width="200" alt="Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans"></a><br><a href="comparisons/analyzestripes-pelican-four-model-oneshot.md">Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans</a> · 👍 0</td>
 </tr>
 </table>
