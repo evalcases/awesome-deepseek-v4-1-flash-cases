@@ -8,28 +8,35 @@ The best real-world DeepSeek V4.1 Flash outputs people posted, picked by [EvalCa
 **Released:** 2026-10-16  
 **On EvalCases:** https://www.evalcases.com/models/deepseek-v4-1-flash
 
-## Cases (2)
+## Cases (3)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/deepseek-v4-1-flash-apex-f1-configurator"><img src="assets/thumbs/deepseek-v4-1-flash-apex-f1-configurator.jpg" width="200" alt="Apex Formula 1 Configurator"></a><br><a href="cases/deepseek-v4-1-flash-apex-f1-configurator.md">Apex Formula 1 Configurator</a> · 👍 173</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/voxel-floating-kingdom"><img src="assets/thumbs/voxel-floating-kingdom.jpg" width="200" alt="Voxel floating kingdom of sky islands and sailing ships"></a><br><a href="cases/voxel-floating-kingdom.md">Voxel floating kingdom of sky islands and sailing ships</a> · 👍 73</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/excavator-loading-dump-truck"><img src="assets/thumbs/excavator-loading-dump-truck.jpg" width="200" alt="Three.js Excavator Loading a Dump Truck"></a><br><a href="cases/excavator-loading-dump-truck.md">Three.js Excavator Loading a Dump Truck</a> · 👍 69</td>
 </tr>
 </table>
 
-## Comparisons (14)
+## Comparisons (20)
 
 DeepSeek V4.1 Flash side by side with other models. Each comparison also appears in the other models' repos.
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/shedntcare-step-5-vs-deepseek-v4-1-flash-orbit-x"><img src="assets/thumbs/shedntcare-step-5-vs-deepseek-v4-1-flash-orbit-x.jpg" width="200" alt="Step 5 vs DeepSeek V4.1 Flash: Orbit X, Same Project Brief"></a><br><a href="comparisons/shedntcare-step-5-vs-deepseek-v4-1-flash-orbit-x.md">Step 5 vs DeepSeek V4.1 Flash: Orbit X, Same Project Brief</a> · 👍 237</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/voxel-floating-kingdom-threejs-deepseek-vs-opus"><img src="assets/thumbs/voxel-floating-kingdom-threejs-deepseek-vs-opus.jpg" width="200" alt="Voxel floating kingdom built in three.js, DeepSeek V4.1 Flash vs Claude Opus 5.5"></a><br><a href="comparisons/voxel-floating-kingdom-threejs-deepseek-vs-opus.md">Voxel floating kingdom built in three.js, DeepSeek V4.1 Flash vs Claude Opus 5.5</a> · 👍 262</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/frog-bicycle-test-deepseek-vs-astra"><img src="assets/thumbs/frog-bicycle-test-deepseek-vs-astra.jpg" width="200" alt="Frog riding a bicycle through a town, DeepSeek V4.1 Flash vs GPT-6.3 Astra"></a><br><a href="comparisons/frog-bicycle-test-deepseek-vs-astra.md">Frog riding a bicycle through a town, DeepSeek V4.1 Flash vs GPT-6.3 Astra</a> · 👍 260</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/combine-harvester-vs-deepseek"><img src="assets/thumbs/combine-harvester-vs-deepseek.jpg" width="200" alt="Combine Harvester: HungerG vs DeepSeek"></a><br><a href="comparisons/combine-harvester-vs-deepseek.md">Combine Harvester: HungerG vs DeepSeek</a> · 👍 240</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models"><img src="assets/thumbs/alicankiraz0-port-crane-chess-four-models.jpg" width="200" alt="MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess"></a><br><a href="comparisons/alicankiraz0-port-crane-chess-four-models.md">MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess</a> · 👍 110</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/crypto-trading-dashboard-comparison"><img src="assets/thumbs/crypto-trading-dashboard-comparison.jpg" width="200" alt="Crypto Trading Intelligence Dashboard"></a><br><a href="comparisons/crypto-trading-dashboard-comparison.md">Crypto Trading Intelligence Dashboard</a> · 👍 168</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models"><img src="assets/thumbs/alicankiraz0-port-crane-chess-four-models.jpg" width="200" alt="MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess"></a><br><a href="comparisons/alicankiraz0-port-crane-chess-four-models.md">MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess</a> · 👍 110</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-deepseek-v4-1-flash"><img src="assets/thumbs/minimax-m4-vs-deepseek-v4-1-flash.jpg" width="200" alt="Voxel garden scenes with pagodas, MiniMax M4 vs DeepSeek V4.1 Flash"></a><br><a href="comparisons/minimax-m4-vs-deepseek-v4-1-flash.md">Voxel garden scenes with pagodas, MiniMax M4 vs DeepSeek V4.1 Flash</a> · 👍 155</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/crypto-trading-dashboard-comparison"><img src="assets/thumbs/crypto-trading-dashboard-comparison.jpg" width="200" alt="Crypto Trading Intelligence Dashboard"></a><br><a href="comparisons/crypto-trading-dashboard-comparison.md">Crypto Trading Intelligence Dashboard</a> · 👍 168</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gaussian-splat-snow-village"><img src="assets/thumbs/gaussian-splat-snow-village.jpg" width="200" alt="Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek &amp; Astra"></a><br><a href="comparisons/gaussian-splat-snow-village.md">Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek &amp; Astra</a> · 👍 163</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sky-city-four-model-code-comparison"><img src="assets/thumbs/sky-city-four-model-code-comparison.jpg" width="200" alt="3D sky city and airship explorer built in code by four models"></a><br><a href="comparisons/sky-city-four-model-code-comparison.md">3D sky city and airship explorer built in code by four models</a> · 👍 107</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/a380-takeoff-threejs"><img src="assets/thumbs/a380-takeoff-threejs.jpg" width="200" alt="Airbus A380 Takeoff in Three.js"></a><br><a href="comparisons/a380-takeoff-threejs.md">Airbus A380 Takeoff in Three.js</a> · 👍 121</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/moroccan-oasis"><img src="assets/thumbs/moroccan-oasis.jpg" width="200" alt="Moroccan Oasis"></a><br><a href="comparisons/moroccan-oasis.md">Moroccan Oasis</a> · 👍 59</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blender-ramen-stall-diorama"><img src="assets/thumbs/blender-ramen-stall-diorama.jpg" width="200" alt="Blender Ramen Stall Diorama"></a><br><a href="comparisons/blender-ramen-stall-diorama.md">Blender Ramen Stall Diorama</a> · 👍 105</td>
@@ -41,6 +48,8 @@ DeepSeek V4.1 Flash side by side with other models. Each comparison also appears
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/drifting-isle-comparison"><img src="assets/thumbs/drifting-isle-comparison.jpg" width="200" alt="Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash"></a><br><a href="comparisons/drifting-isle-comparison.md">Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash</a> · 👍 102</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rainy-night-chinese-courtyard-deepseek-vs-minimax"><img src="assets/thumbs/rainy-night-chinese-courtyard-deepseek-vs-minimax.jpg" width="200" alt="Rainy night Chinese courtyard in neon light, DeepSeek V4.1 Flash vs MiniMax M4"></a><br><a href="comparisons/rainy-night-chinese-courtyard-deepseek-vs-minimax.md">Rainy night Chinese courtyard in neon light, DeepSeek V4.1 Flash vs MiniMax M4</a> · 👍 58</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/road-bike-blender-modeling-deepseek-vs-astra"><img src="assets/thumbs/road-bike-blender-modeling-deepseek-vs-astra.jpg" width="200" alt="Road bike modeled in Blender, DeepSeek V4.1 Flash vs GPT-6.3 Astra"></a><br><a href="comparisons/road-bike-blender-modeling-deepseek-vs-astra.md">Road bike modeled in Blender, DeepSeek V4.1 Flash vs GPT-6.3 Astra</a> · 👍 42</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/freestyle-swimmer-four-model-stack"><img src="assets/thumbs/freestyle-swimmer-four-model-stack.jpg" width="200" alt="Freestyle swimmer pool sim, four-model stack"></a><br><a href="comparisons/freestyle-swimmer-four-model-stack.md">Freestyle swimmer pool sim, four-model stack</a> · 👍 39</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot"><img src="assets/thumbs/analyzestripes-pelican-four-model-oneshot.jpg" width="200" alt="Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans"></a><br><a href="comparisons/analyzestripes-pelican-four-model-oneshot.md">Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans</a> · 👍 0</td>
 </tr>
