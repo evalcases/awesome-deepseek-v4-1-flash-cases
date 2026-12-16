@@ -9,7 +9,7 @@ A voxel-style scene of a floating kingdom: sky islands with castles, sailing shi
 | Model | [DeepSeek V4.1 Flash](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@marcthecreatorr](https://x.com/marcthecreatorr) |
-| Original post | 18k views · 73 likes · 2 reposts · 15 bookmarks · 8 replies (as of 2026-12-15) |
+| Original post | 27k views · 92 likes · 4 reposts · 18 bookmarks · 11 replies (as of 2026-12-16) |
 
 ## Output
 
