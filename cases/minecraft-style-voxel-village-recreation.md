@@ -9,7 +9,7 @@ A flythrough of a voxel world recreated in the style of Minecraft: villages, wat
 | Model | [DeepSeek V4.1 Flash](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@RezAIT00](https://x.com/RezAIT00) |
-| Original post | 3.9k views · 113 likes · 5 reposts · 16 bookmarks · 16 replies (as of 2026-12-15) |
+| Original post | 4.1k views · 116 likes · 5 reposts · 17 bookmarks · 17 replies (as of 2026-12-16) |
 
 ## Output
 
