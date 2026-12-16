@@ -9,7 +9,7 @@ A repo-game vignette where a 2003 Pontiac is being taken from a trailer home own
 | Model | [DeepSeek V4.1 Flash](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@bijanbowen](https://x.com/bijanbowen) |
-| Original post | 5.1k views · 171 likes · 3 reposts · 10 bookmarks · 17 replies (as of 2026-12-15) |
+| Original post | 5.7k views · 182 likes · 3 reposts · 10 bookmarks · 17 replies (as of 2026-12-16) |
 
 ## Output
 

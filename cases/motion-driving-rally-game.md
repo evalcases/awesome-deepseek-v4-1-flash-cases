@@ -9,7 +9,7 @@ A rally-style motion driving game produced through the API for about forty cents
 | Model | [DeepSeek V4.1 Flash](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@bijanbowen](https://x.com/bijanbowen) |
-| Original post | 7.5k views · 259 likes · 11 reposts · 28 bookmarks · 14 replies (as of 2026-12-15) |
+| Original post | 14k views · 453 likes · 14 reposts · 50 bookmarks · 21 replies (as of 2026-12-16) |
 
 ## Output
 
