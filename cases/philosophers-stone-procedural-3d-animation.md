@@ -10,7 +10,7 @@ A procedural 3D animation titled 哲学家之石 / EL PRECIO DE TODO: a dark tem
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@ErickSky](https://x.com/ErickSky) |
-| Original post | 3.3k views · 99 likes · 3 reposts · 27 bookmarks · 6 replies (as of 2026-12-16) |
+| Original post | 3.4k views · 99 likes · 3 reposts · 27 bookmarks · 6 replies (as of 2026-12-17) |
 
 ## Output
 

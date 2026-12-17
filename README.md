@@ -8,7 +8,7 @@ The best real-world DeepSeek V4.1 Flash outputs people posted, picked by [EvalCa
 **Released:** 2026-10-16  
 **On EvalCases:** https://www.evalcases.com/models/deepseek-v4-1-flash
 
-## Cases (19)
+## Cases (20)
 
 <table>
 <tr>
@@ -38,6 +38,7 @@ The best real-world DeepSeek V4.1 Flash outputs people posted, picked by [EvalCa
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rainy-night-convenience-store-3d-scene"><img src="assets/thumbs/rainy-night-convenience-store-3d-scene.jpg" width="200" alt="Rainy night convenience store modeled in 3D"></a><br><a href="cases/rainy-night-convenience-store-3d-scene.md">Rainy night convenience store modeled in 3D</a> · 👍 38</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/artistic-pelican-riding-bicycle"><img src="assets/thumbs/artistic-pelican-riding-bicycle.jpg" width="200" alt="Artistic pelican riding a bicycle in a swirling starry-night style"></a><br><a href="cases/artistic-pelican-riding-bicycle.md">Artistic pelican riding a bicycle in a swirling starry-night style</a> · 👍 34</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/deepseek-v4-1-flash-1214-update-intro-video"><img src="assets/thumbs/deepseek-v4-1-flash-1214-update-intro-video.jpg" width="200" alt="Japanese motion-graphics intro video presenting the DeepSeek V4.1 Flash 1214 update"></a><br><a href="cases/deepseek-v4-1-flash-1214-update-intro-video.md">Japanese motion-graphics intro video presenting the DeepSeek V4.1 Flash 1214 update</a> · 👍 13</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-riding-bicycle-3d-render"><img src="assets/thumbs/pelican-riding-bicycle-3d-render.jpg" width="200" alt="3D pelican riding a bicycle along a seaside road"></a><br><a href="cases/pelican-riding-bicycle-3d-render.md">3D pelican riding a bicycle along a seaside road</a> · 👍 25</td>
 </tr>
 </table>
@@ -60,10 +61,10 @@ DeepSeek V4.1 Flash side by side with other models. Each comparison also appears
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gaussian-splat-snow-village"><img src="assets/thumbs/gaussian-splat-snow-village.jpg" width="200" alt="Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek &amp; Astra"></a><br><a href="comparisons/gaussian-splat-snow-village.md">Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek &amp; Astra</a> · 👍 163</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cyberpunk-driving-sim-deepseek-vs-gemini-comparison"><img src="assets/thumbs/cyberpunk-driving-sim-deepseek-vs-gemini-comparison.jpg" width="200" alt="Cyberpunk driving simulation, DeepSeek V4.1 Flash 1214 vs Gemini 4 Neon"></a><br><a href="comparisons/cyberpunk-driving-sim-deepseek-vs-gemini-comparison.md">Cyberpunk driving simulation, DeepSeek V4.1 Flash 1214 vs Gemini 4 Neon</a> · 👍 122</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cyberpunk-driving-sim-deepseek-vs-gemini-comparison"><img src="assets/thumbs/cyberpunk-driving-sim-deepseek-vs-gemini-comparison.jpg" width="200" alt="Cyberpunk driving simulation, DeepSeek V4.1 Flash 1214 vs Gemini 4 Neon"></a><br><a href="comparisons/cyberpunk-driving-sim-deepseek-vs-gemini-comparison.md">Cyberpunk driving simulation, DeepSeek V4.1 Flash 1214 vs Gemini 4 Neon</a> · 👍 123</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sky-city-four-model-code-comparison"><img src="assets/thumbs/sky-city-four-model-code-comparison.jpg" width="200" alt="3D sky city and airship explorer built in code by four models"></a><br><a href="comparisons/sky-city-four-model-code-comparison.md">3D sky city and airship explorer built in code by four models</a> · 👍 119</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/signal-noise-web-design-deepseek-vs-opus"><img src="assets/thumbs/signal-noise-web-design-deepseek-vs-opus.jpg" width="200" alt="SIGNAL / NOISE Editorial Website Designs, DeepSeek V4.1 Flash 1214 vs Opus 5.5 vs 1017"></a><br><a href="comparisons/signal-noise-web-design-deepseek-vs-opus.md">SIGNAL / NOISE Editorial Website Designs, DeepSeek V4.1 Flash 1214 vs Opus 5.5 vs 1017</a> · 👍 65</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/a380-takeoff-threejs"><img src="assets/thumbs/a380-takeoff-threejs.jpg" width="200" alt="Airbus A380 Takeoff in Three.js"></a><br><a href="comparisons/a380-takeoff-threejs.md">Airbus A380 Takeoff in Three.js</a> · 👍 121</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/signal-noise-web-design-deepseek-vs-opus"><img src="assets/thumbs/signal-noise-web-design-deepseek-vs-opus.jpg" width="200" alt="SIGNAL / NOISE Editorial Website Designs, DeepSeek V4.1 Flash 1214 vs Opus 5.5 vs 1017"></a><br><a href="comparisons/signal-noise-web-design-deepseek-vs-opus.md">SIGNAL / NOISE Editorial Website Designs, DeepSeek V4.1 Flash 1214 vs Opus 5.5 vs 1017</a> · 👍 61</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/moroccan-oasis"><img src="assets/thumbs/moroccan-oasis.jpg" width="200" alt="Moroccan Oasis"></a><br><a href="comparisons/moroccan-oasis.md">Moroccan Oasis</a> · 👍 59</td>
