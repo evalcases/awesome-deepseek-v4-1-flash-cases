@@ -43,7 +43,7 @@ The best real-world DeepSeek V4.1 Flash outputs people posted, picked by [EvalCa
 </tr>
 </table>
 
-## Comparisons (30)
+## Comparisons (29)
 
 DeepSeek V4.1 Flash side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -92,13 +92,12 @@ DeepSeek V4.1 Flash side by side with other models. Each comparison also appears
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison"><img src="assets/thumbs/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison.jpg" width="200" alt="Xuanzang's journey map animation, DeepSeek V4.1 Flash 1214 vs GPT 6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison.md">Xuanzang's journey map animation, DeepSeek V4.1 Flash 1214 vs GPT 6.2 Sol vs Opus 5.5</a> · 👍 19</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot"><img src="assets/thumbs/analyzestripes-pelican-four-model-oneshot.jpg" width="200" alt="Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans"></a><br><a href="comparisons/analyzestripes-pelican-four-model-oneshot.md">Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans</a> · 👍 0</td>
 </tr>
 </table>
 
 ## What gets in
 
-Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones whose original post reached our likes, views or heat bar (at least 100 points, likes + 2 × bookmarks).
 
 ## Credit and removal
 
