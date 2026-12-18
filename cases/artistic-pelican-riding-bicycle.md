@@ -9,7 +9,7 @@ An artistic illustration of a pelican with a red scarf riding a bicycle along a 
 | Model | [DeepSeek V4.1 Flash](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@leo114119](https://x.com/leo114119) |
-| Original post | 6.5k views · 34 likes · 3 reposts · 3 bookmarks · 16 replies (as of 2026-12-18) |
+| Original post | 6.5k views · 34 likes · 3 reposts · 3 bookmarks · 15 replies (as of 2026-12-18) |
 
 ## Output
 
