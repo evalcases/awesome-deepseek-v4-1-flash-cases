@@ -17,6 +17,8 @@ A browser 3D demolition game built by nine DeepSeek-V4.1-Flash agents: an armore
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/skyscraper-demolition-game-deepseek-flash)
 
+[Output link](https://bench-portal.pages.dev/games/total-destruction-sandbox-deepseek-v41-flash/)
+
 **Note:** Via @superalesha on X. Nine agents (1 orchestrator + 8 workers).
 
 ---
