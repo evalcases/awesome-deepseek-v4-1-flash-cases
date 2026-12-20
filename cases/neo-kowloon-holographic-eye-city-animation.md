@@ -10,7 +10,7 @@ A procedural 3D animation titled NEO-KOWLOON: a neon cyberpunk city with HUD ove
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@ErickSky](https://x.com/ErickSky) |
-| Original post | 3.1k views · 69 likes · 2 reposts · 28 bookmarks · 5 replies (as of 2026-12-19) |
+| Original post | 3.1k views · 69 likes · 2 reposts · 28 bookmarks · 5 replies (as of 2026-12-20) |
 
 ## Output
 
