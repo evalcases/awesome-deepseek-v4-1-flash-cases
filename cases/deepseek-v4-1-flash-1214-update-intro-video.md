@@ -9,7 +9,7 @@ A Japanese motion-graphics video introducing an update: title cards such as "呼
 | Model | [DeepSeek V4.1 Flash](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@momotomo1](https://x.com/momotomo1) |
-| Original post | 5.5k views · 13 likes · 1 reposts · 7 bookmarks · 0 replies (as of 2026-12-22) |
+| Original post | 5.5k views · 13 likes · 1 reposts · 7 bookmarks · 0 replies (as of 2026-12-23) |
 
 ## Output
 

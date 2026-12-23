@@ -9,7 +9,7 @@ A stacked video comparing the same pelican-riding-a-bicycle prompt on DeepSeek V
 | Model | [DeepSeek V4.1 Flash](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@leo114119](https://x.com/leo114119) |
-| Original post | 6.4k views · 42 likes · 0 reposts · 5 bookmarks · 20 replies (as of 2026-12-22) |
+| Original post | 6.4k views · 42 likes · 0 reposts · 5 bookmarks · 20 replies (as of 2026-12-23) |
 
 ## Output
 
