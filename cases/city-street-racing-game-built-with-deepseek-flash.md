@@ -9,7 +9,7 @@ The author built a racing game through city streets with DeepSeek V4.1 Flash 121
 | Model | [DeepSeek V4.1 Flash](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@direkturcrypto](https://x.com/direkturcrypto) |
-| Original post | 157k views · 2.8k likes · 141 reposts · 729 bookmarks · 159 replies (as of 2026-12-22) |
+| Original post | 158k views · 2.8k likes · 143 reposts · 737 bookmarks · 159 replies (as of 2026-12-23) |
 
 ## Output
 
