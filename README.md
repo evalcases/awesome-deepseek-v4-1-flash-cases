@@ -5,7 +5,7 @@
 The best real-world DeepSeek V4.1 Flash outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** DeepSeek  
-**Released:** 2026-10-16  
+**Released:** 2026-10-17  
 **On EvalCases:** https://www.evalcases.com/models/deepseek-v4-1-flash
 
 ## Cases (21)
@@ -46,7 +46,7 @@ The best real-world DeepSeek V4.1 Flash outputs people posted, picked by [EvalCa
 </tr>
 </table>
 
-## Comparisons (29)
+## Comparisons (30)
 
 DeepSeek V4.1 Flash side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -73,13 +73,13 @@ DeepSeek V4.1 Flash side by side with other models. Each comparison also appears
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sky-city-four-model-code-comparison"><img src="assets/thumbs/sky-city-four-model-code-comparison.jpg" width="200" alt="3D sky city and airship explorer built in code by four models"></a><br><a href="comparisons/sky-city-four-model-code-comparison.md">3D sky city and airship explorer built in code by four models</a> · 👍 120</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/signal-noise-web-design-deepseek-vs-opus"><img src="assets/thumbs/signal-noise-web-design-deepseek-vs-opus.jpg" width="200" alt="SIGNAL / NOISE Editorial Website Designs, DeepSeek V4.1 Flash 1214 vs Opus 5.5 vs 1017"></a><br><a href="comparisons/signal-noise-web-design-deepseek-vs-opus.md">SIGNAL / NOISE Editorial Website Designs, DeepSeek V4.1 Flash 1214 vs Opus 5.5 vs 1017</a> · 👍 66</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/a380-takeoff-threejs"><img src="assets/thumbs/a380-takeoff-threejs.jpg" width="200" alt="Airbus A380 Takeoff in Three.js"></a><br><a href="comparisons/a380-takeoff-threejs.md">Airbus A380 Takeoff in Three.js</a> · 👍 121</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/moroccan-oasis"><img src="assets/thumbs/moroccan-oasis.jpg" width="200" alt="Moroccan Oasis"></a><br><a href="comparisons/moroccan-oasis.md">Moroccan Oasis</a> · 👍 59</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sakura-viaduct"><img src="assets/thumbs/sakura-viaduct.jpg" width="200" alt="Sakura Viaduct"></a><br><a href="comparisons/sakura-viaduct.md">Sakura Viaduct</a> · 👍 59</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blender-ramen-stall-diorama"><img src="assets/thumbs/blender-ramen-stall-diorama.jpg" width="200" alt="Blender Ramen Stall Diorama"></a><br><a href="comparisons/blender-ramen-stall-diorama.md">Blender Ramen Stall Diorama</a> · 👍 105</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sakura-viaduct"><img src="assets/thumbs/sakura-viaduct.jpg" width="200" alt="Sakura Viaduct"></a><br><a href="comparisons/sakura-viaduct.md">Sakura Viaduct</a> · 👍 59</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lavender-mill"><img src="assets/thumbs/lavender-mill.jpg" width="200" alt="Lavender Mill"></a><br><a href="comparisons/lavender-mill.md">Lavender Mill</a> · 👍 59</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blender-ramen-stall-diorama"><img src="assets/thumbs/blender-ramen-stall-diorama.jpg" width="200" alt="Blender Ramen Stall Diorama"></a><br><a href="comparisons/blender-ramen-stall-diorama.md">Blender Ramen Stall Diorama</a> · 👍 105</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neon-rain-noodle"><img src="assets/thumbs/neon-rain-noodle.jpg" width="200" alt="Neon Rain Noodle"></a><br><a href="comparisons/neon-rain-noodle.md">Neon Rain Noodle</a> · 👍 59</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/moroccan-oasis"><img src="assets/thumbs/moroccan-oasis.jpg" width="200" alt="Moroccan Oasis"></a><br><a href="comparisons/moroccan-oasis.md">Moroccan Oasis</a> · 👍 59</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/drifting-isle-comparison"><img src="assets/thumbs/drifting-isle-comparison.jpg" width="200" alt="Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash"></a><br><a href="comparisons/drifting-isle-comparison.md">Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash</a> · 👍 102</td>
@@ -94,6 +94,7 @@ DeepSeek V4.1 Flash side by side with other models. Each comparison also appears
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/night-canal-town-3d-scene-deepseek-vs-opus-comparison"><img src="assets/thumbs/night-canal-town-3d-scene-deepseek-vs-opus-comparison.jpg" width="200" alt="Night canal town 3D scene, DeepSeek V4.1 Flash 1214 left vs Claude Opus 5.5 right"></a><br><a href="comparisons/night-canal-town-3d-scene-deepseek-vs-opus-comparison.md">Night canal town 3D scene, DeepSeek V4.1 Flash 1214 left vs Claude Opus 5.5 right</a> · 👍 57</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/galloping-horse-four-model-comparison"><img src="assets/thumbs/galloping-horse-four-model-comparison.jpg" width="200" alt="Galloping Horse in Four Model Versions"></a><br><a href="comparisons/galloping-horse-four-model-comparison.md">Galloping Horse in Four Model Versions</a> · 👍 22</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison"><img src="assets/thumbs/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison.jpg" width="200" alt="Xuanzang's journey map animation, DeepSeek V4.1 Flash 1214 vs GPT 6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison.md">Xuanzang's journey map animation, DeepSeek V4.1 Flash 1214 vs GPT 6.2 Sol vs Opus 5.5</a> · 👍 19</td>
 </tr>
 </table>
