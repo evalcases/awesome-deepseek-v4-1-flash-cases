@@ -10,7 +10,7 @@ The author built a Three.js space game on two DGX Sparks in around 30 minutes wi
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@jayleaton](https://x.com/jayleaton) |
-| Original post | 6.9k views · 108 likes · 3 reposts · 18 bookmarks · 18 replies (as of 2026-12-23) |
+| Original post | 7k views · 108 likes · 3 reposts · 18 bookmarks · 18 replies (as of 2026-12-24) |
 
 ## Output
 
