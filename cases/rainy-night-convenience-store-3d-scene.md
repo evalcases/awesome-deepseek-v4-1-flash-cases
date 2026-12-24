@@ -9,7 +9,7 @@ A 3D-modeled convenience store at a rainy night intersection, with glowing windo
 | Model | [DeepSeek V4.1 Flash](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@leo114119](https://x.com/leo114119) |
-| Original post | 11k views · 38 likes · 2 reposts · 3 bookmarks · 9 replies (as of 2026-12-23) |
+| Original post | 11k views · 38 likes · 2 reposts · 3 bookmarks · 9 replies (as of 2026-12-24) |
 
 ## Output
 

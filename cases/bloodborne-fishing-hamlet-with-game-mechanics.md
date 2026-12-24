@@ -9,7 +9,7 @@ A realistic copy of Bloodborne's fishing hamlet built in Blender and Godot, with
 | Model | [DeepSeek V4.1 Flash](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@0xSero](https://x.com/0xSero) |
-| Original post | 7.9k views · 160 likes · 3 reposts · 28 bookmarks · 12 replies (as of 2026-12-23) |
+| Original post | 7.9k views · 160 likes · 3 reposts · 28 bookmarks · 12 replies (as of 2026-12-24) |
 
 ## Prompt
 

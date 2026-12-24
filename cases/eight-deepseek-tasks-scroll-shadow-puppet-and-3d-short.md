@@ -9,7 +9,7 @@ A long video of eight tasks: a riverside scene like the Along the River During t
 | Model | [DeepSeek V4.1 Flash](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@nicekate8888](https://x.com/nicekate8888) |
-| Original post | 6.1k views · 27 likes · 0 reposts · 9 bookmarks · 8 replies (as of 2026-12-23) |
+| Original post | 6.1k views · 27 likes · 0 reposts · 9 bookmarks · 8 replies (as of 2026-12-24) |
 
 ## Output
 
