@@ -9,7 +9,7 @@ A browser 3D demolition game built by nine DeepSeek-V4.1-Flash agents: an armore
 | Model | [DeepSeek V4.1 Flash](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@superalesha](https://x.com/superalesha) |
-| Original post | 28k views · 383 likes · 25 reposts · 123 bookmarks · 32 replies (as of 2026-12-24) |
+| Original post | 28k views · 384 likes · 25 reposts · 123 bookmarks · 32 replies (as of 2026-12-25) |
 
 ## Output
 
