@@ -6,7 +6,7 @@ A side-by-side comparison of the same watermill scene, labeled Kimi-K3.2-Flash o
 
 | | |
 |---|---|
-| Models | [Kimi K3.2 Flash](https://www.evalcases.com/models/kimi-k3-2-flash) vs [DeepSeek V4.1 Flash](../README.md) |
+| Models | [Kimi K3.2 Flash](https://github.com/evalcases/awesome-kimi-k3-2-flash-cases) vs [DeepSeek V4.1 Flash](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@ItsmeAjayKV](https://x.com/ItsmeAjayKV) |
 | Original post | 9.9k views · 91 likes · 3 reposts · 14 bookmarks · 22 replies (as of 2026-12-29) |
