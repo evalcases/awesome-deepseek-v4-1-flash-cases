@@ -61,7 +61,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 </tr>
 </table>
 
-## Comparisons (33)
+## Comparisons (34)
 
 DeepSeek V4.1 Flash side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -111,10 +111,11 @@ DeepSeek V4.1 Flash side by side with other models. Each comparison also appears
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lion-and-fox-soccer-animation-deepseek-vs-astra"><img src="assets/thumbs/lion-and-fox-soccer-animation-deepseek-vs-astra.jpg" width="200" alt="Lion and fox soccer animation made in C++, GPT-6.3 Astra vs DeepSeek V4.1 Flash"></a><br><a href="comparisons/lion-and-fox-soccer-animation-deepseek-vs-astra.md">Lion and fox soccer animation made in C++, GPT-6.3 Astra vs DeepSeek V4.1 Flash</a> · 👍 48</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/playable-voxel-world-deepseek-vs-astra"><img src="assets/thumbs/playable-voxel-world-deepseek-vs-astra.jpg" width="200" alt="Playable voxel world built from a single prompt, DeepSeek V4.1 Flash vs GPT-6.3 Astra"></a><br><a href="comparisons/playable-voxel-world-deepseek-vs-astra.md">Playable voxel world built from a single prompt, DeepSeek V4.1 Flash vs GPT-6.3 Astra</a> · 👍 49</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/four-models-animated-running-ostrich"><img src="assets/thumbs/four-models-animated-running-ostrich.jpg" width="200" alt="Animated Ostrich Runs Across a Savanna"></a><br><a href="comparisons/four-models-animated-running-ostrich.md">Animated Ostrich Runs Across a Savanna</a> · 👍 38</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/night-canal-town-3d-scene-deepseek-vs-opus-comparison"><img src="assets/thumbs/night-canal-town-3d-scene-deepseek-vs-opus-comparison.jpg" width="200" alt="Night canal town 3D scene, DeepSeek V4.1 Flash 1214 left vs Claude Opus 5.5 right"></a><br><a href="comparisons/night-canal-town-3d-scene-deepseek-vs-opus-comparison.md">Night canal town 3D scene, DeepSeek V4.1 Flash 1214 left vs Claude Opus 5.5 right</a> · 👍 58</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison"><img src="assets/thumbs/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison.jpg" width="200" alt="Xuanzang's journey map animation, DeepSeek V4.1 Flash 1214 vs GPT 6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison.md">Xuanzang's journey map animation, DeepSeek V4.1 Flash 1214 vs GPT 6.2 Sol vs Opus 5.5</a> · 👍 19</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison"><img src="assets/thumbs/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison.jpg" width="200" alt="Xuanzang's journey map animation, DeepSeek V4.1 Flash 1214 vs GPT 6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison.md">Xuanzang's journey map animation, DeepSeek V4.1 Flash 1214 vs GPT 6.2 Sol vs Opus 5.5</a> · 👍 19</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/robot-dog-humanoid-leash-comparison"><img src="assets/thumbs/robot-dog-humanoid-leash-comparison.jpg" width="200" alt="Four Models Animate a Robot Dog Walking a Humanoid"></a><br><a href="comparisons/robot-dog-humanoid-leash-comparison.md">Four Models Animate a Robot Dog Walking a Humanoid</a> · 👍 6</td>
 </tr>
 </table>
