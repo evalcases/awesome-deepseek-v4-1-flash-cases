@@ -10,7 +10,7 @@ A side-by-side floating-tree experiment compares the base DeepSeek V4.1 Flash re
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | One-shot |
 | Author | [@sudoingX](https://x.com/sudoingX) |
-| Original post | 6k views · 50 likes · 4 reposts · 14 bookmarks · 4 replies (as of 2026-12-29) |
+| Original post | 6k views · 50 likes · 4 reposts · 13 bookmarks · 4 replies (as of 2026-12-30) |
 
 ## Output
 
