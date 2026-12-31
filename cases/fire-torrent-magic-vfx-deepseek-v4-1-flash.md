@@ -9,7 +9,7 @@ A flame VFX made with C++: a fireball streaks past stone spheres and bursts into
 | Model | [DeepSeek V4.1 Flash](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@yugen_matuni](https://x.com/yugen_matuni) |
-| Original post | 13k views · 204 likes · 17 reposts · 111 bookmarks · 4 replies (as of 2026-12-30) |
+| Original post | 13k views · 205 likes · 17 reposts · 112 bookmarks · 4 replies (as of 2026-12-31) |
 
 ## Output
 
