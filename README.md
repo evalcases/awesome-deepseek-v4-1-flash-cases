@@ -98,8 +98,8 @@ DeepSeek V4.1 Flash side by side with other models. Each comparison also appears
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/moroccan-oasis"><img src="assets/thumbs/moroccan-oasis.jpg" width="200" alt="Moroccan Oasis"></a><br><a href="comparisons/moroccan-oasis.md">Moroccan Oasis</a> · 👍 59</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mushroom-diorama-kimi-vs-deepseek"><img src="assets/thumbs/mushroom-diorama-kimi-vs-deepseek.jpg" width="200" alt="Rainy Mushroom Diorama: Kimi K3.2 Flash vs DeepSeek V4.1 Flash"></a><br><a href="comparisons/mushroom-diorama-kimi-vs-deepseek.md">Rainy Mushroom Diorama: Kimi K3.2 Flash vs DeepSeek V4.1 Flash</a> · 👍 71</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/drifting-isle-comparison"><img src="assets/thumbs/drifting-isle-comparison.jpg" width="200" alt="Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash"></a><br><a href="comparisons/drifting-isle-comparison.md">Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash</a> · 👍 102</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mushroom-diorama-kimi-vs-deepseek"><img src="assets/thumbs/mushroom-diorama-kimi-vs-deepseek.jpg" width="200" alt="Rainy Mushroom Diorama: Kimi K3.2 Flash vs DeepSeek V4.1 Flash"></a><br><a href="comparisons/mushroom-diorama-kimi-vs-deepseek.md">Rainy Mushroom Diorama: Kimi K3.2 Flash vs DeepSeek V4.1 Flash</a> · 👍 70</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/galloping-horse-four-model-comparison"><img src="assets/thumbs/galloping-horse-four-model-comparison.jpg" width="200" alt="Galloping Horse in Four Model Versions"></a><br><a href="comparisons/galloping-horse-four-model-comparison.md">Galloping Horse in Four Model Versions</a> · 👍 53</td>
 </tr>
 <tr>
